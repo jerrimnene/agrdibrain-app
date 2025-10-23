@@ -1,0 +1,108 @@
+{
+  "season": "2024/25",
+  "official_prices": {
+    "gmb_producer_prices_usd_per_tonne": {
+      "grade_1": 335,
+      "grade_2": 310,
+      "grade_3": 285,
+      "payment_terms": "Cash on delivery or seasonal credit"
+    }
+  },
+  "market_channels": {
+    "grain_marketing_board": {
+      "share_percent": "40-50",
+      "advantages": [
+        "guaranteed_market",
+        "standardized_prices",
+        "quality_premiums"
+      ],
+      "requirements": [
+        "moisture_14_percent_max",
+        "grading_standards",
+        "delivery_points"
+      ]
+    },
+    "private_traders": {
+      "share_percent": "30-40",
+      "price_range_usd_per_tonne": "320-380",
+      "advantages": [
+        "competitive_prices",
+        "flexible_payments",
+        "farm_gate_collection"
+      ]
+    },
+    "direct_to_millers": {
+      "share_percent": "10-15",
+      "price_premium_percent": "5-10",
+      "requirements": [
+        "large_volumes",
+        "consistent_quality",
+        "contracts"
+      ]
+    },
+    "export_markets": {
+      "share_percent": "5-10",
+      "destinations": [
+        "regional_sadc",
+        "food_aid_programs"
+      ],
+      "price_range_usd_per_tonne": "350-400"
+    }
+  },
+  "provincial_price_variations": {
+    "mashonaland_provinces": {
+      "average_price_usd_per_tonne": 340,
+      "factors": [
+        "proximity_to_harare",
+        "good_transport",
+        "multiple_buyers"
+      ]
+    },
+    "matabeleland_provinces": {
+      "average_price_usd_per_tonne": 325,
+      "factors": [
+        "transport_costs",
+        "limited_buyers",
+        "drought_risk"
+      ]
+    },
+    "midlands_masvingo": {
+      "average_price_usd_per_tonne": 335,
+      "factors": [
+        "central_location",
+        "mixed_transport_access"
+      ]
+    }
+  },
+  "seasonal_price_trends": {
+    "harvest_period_april_june": {
+      "price_level": "Lowest",
+      "typical_price_usd_per_tonne": "300-320"
+    },
+    "lean_season_november_february": {
+      "price_level": "Highest",
+      "typical_price_usd_per_tonne": "380-450"
+    },
+    "storage_returns": {
+      "potential_gain_percent": "15-25",
+      "risks": [
+        "storage_losses",
+        "quality_deterioration",
+        "market_volatility"
+      ]
+    }
+  },
+  "value_addition_opportunities": {
+    "processing": [
+      "milling",
+      "stock_feed",
+      "brewing"
+    ],
+    "packaging": [
+      "retail_packaging",
+      "branding",
+      "specialty_products"
+    ],
+    "potential_margins": "10-30% above commodity prices"
+  }
+}

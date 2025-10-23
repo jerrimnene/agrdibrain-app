@@ -1,0 +1,98 @@
+{
+  "season": "2024/25",
+  "currency": "USD",
+  "seed_costs": {
+    "hybrids": {
+      "price_range_usd_per_kg": "8-15",
+      "average_usd_per_kg": 11.5,
+      "popular_varieties": [
+        "ZS265",
+        "ZS263",
+        "PAN67",
+        "SC635"
+      ],
+      "characteristics": [
+        "high_yield",
+        "disease_resistant",
+        "hybrid_vigor"
+      ]
+    },
+    "open_pollinated_varieties": {
+      "price_range_usd_per_kg": "2-6",
+      "average_usd_per_kg": 4,
+      "popular_varieties": [
+        "ZS233",
+        "PAN4M-19",
+        "local_varieties"
+      ],
+      "characteristics": [
+        "farmer_saved_seed",
+        "adapted_to_local_conditions"
+      ]
+    }
+  },
+  "fertilizer_costs": {
+    "compound_d_basal": {
+      "price_per_50kg_usd": "28-35",
+      "average_price_usd": 31.5,
+      "application_rate_kg_ha": "200-300",
+      "nutrients": [
+        "N",
+        "P",
+        "K"
+      ]
+    },
+    "top_dressing": {
+      "price_per_50kg_usd": "32-38",
+      "average_price_usd": 35,
+      "application_rate_kg_ha": "150-200",
+      "nutrients": [
+        "N",
+        "S"
+      ]
+    }
+  },
+  "labor_costs_per_day": {
+    "region_I_II": {
+      "usd_per_ha_per_day": "15-25",
+      "activities": [
+        "land_prep",
+        "planting",
+        "weeding",
+        "harvesting"
+      ]
+    },
+    "region_III": {
+      "usd_per_ha_per_day": "12-20",
+      "availability": "Moderate"
+    },
+    "region_IV_V": {
+      "usd_per_ha_per_day": "8-15",
+      "availability": "Good but seasonal"
+    }
+  },
+  "mechanization_costs": {
+    "ploughing_usd_per_ha": "35-55",
+    "planting_usd_per_ha": "20-30",
+    "combine_harvesting_usd_per_ha": "60-75",
+    "transport_usd_per_tonne": "15-25"
+  },
+  "break_even_analysis": {
+    "region_I": {
+      "break_even_yield_t_ha": "3.2-4.1",
+      "production_cost_usd_per_ha": "800-1200"
+    },
+    "region_II": {
+      "break_even_yield_t_ha": "2.8-3.6",
+      "production_cost_usd_per_ha": "600-900"
+    },
+    "region_III": {
+      "break_even_yield_t_ha": "2.2-2.8",
+      "production_cost_usd_per_ha": "400-650"
+    },
+    "region_IV_V": {
+      "break_even_yield_t_ha": "1.8-2.2",
+      "production_cost_usd_per_ha": "300-500"
+    }
+  }
+}

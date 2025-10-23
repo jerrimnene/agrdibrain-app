@@ -1,0 +1,83 @@
+{
+  "season": "2024/25",
+  "data_source": "CLAFA-2",
+  "provinces": {
+    "mashonaland_west": {
+      "area_ha": 384314,
+      "yield_t_ha": 1.5,
+      "production_mt": 576360,
+      "national_share_percent": 25.1,
+      "ranking": 1,
+      "growth_trend": "Leading producer"
+    },
+    "manicaland": {
+      "area_ha": 277663,
+      "yield_t_ha": 1.42,
+      "production_mt": 394326,
+      "national_share_percent": 17.2,
+      "ranking": 2,
+      "year_on_year_growth_percent": 250
+    },
+    "mashonaland_central": {
+      "area_ha": 220932,
+      "yield_t_ha": 1.77,
+      "production_mt": 390969,
+      "national_share_percent": 17.0,
+      "ranking": 3,
+      "distinction": "Highest national yield"
+    },
+    "mashonaland_east": {
+      "area_ha": 215208,
+      "yield_t_ha": 1.6,
+      "production_mt": 344512,
+      "national_share_percent": 15.0,
+      "ranking": 4
+    },
+    "midlands": {
+      "area_ha": 383796,
+      "yield_t_ha": 0.71,
+      "production_mt": 271927,
+      "national_share_percent": 11.8,
+      "ranking": 5,
+      "note": "Largest area but low productivity"
+    },
+    "masvingo": {
+      "area_ha": 172219,
+      "yield_t_ha": 1.05,
+      "production_mt": 181352,
+      "national_share_percent": 7.9,
+      "ranking": 6
+    },
+    "matabeleland_north": {
+      "area_ha": 96386,
+      "yield_t_ha": 0.66,
+      "production_mt": 63274,
+      "national_share_percent": 2.8,
+      "ranking": 7
+    },
+    "matabeleland_south": {
+      "area_ha": 88855,
+      "yield_t_ha": 0.8,
+      "production_mt": 70837,
+      "national_share_percent": 3.1,
+      "ranking": 8
+    }
+  },
+  "analysis": {
+    "top_producers": [
+      "Mashonaland West",
+      "Manicaland",
+      "Mashonaland Central"
+    ],
+    "highest_yields": [
+      "Mashonaland Central",
+      "Mashonaland East",
+      "Mashonaland West"
+    ],
+    "improvement_needed": [
+      "Midlands",
+      "Matabeleland North",
+      "Matabeleland South"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "case_studies_overview": {
+    "total_cases": 8,
+    "regional_coverage": "All natural regions",
+    "focus_areas": [
+      "conservation_agriculture",
+      "variety_adoption",
+      "irrigation",
+      "value_addition"
+    ],
+    "common_success_factors": [
+      "technology_adoption",
+      "proper_timing",
+      "market_access",
+      "group_formation"
+    ]
+  },
+  "conservation_agriculture_success": {
+    "location": "Midlands Province",
+    "farmer_profile": {
+      "name": "John Moyo (representative case)",
+      "farm_size_ha": 5,
+      "farming_system": "A1 resettlement"
+    },
+    "intervention": {
+      "technology": "Conservation Agriculture (CA)",
+      "support_agency": "AGRITEX with NGO partner",
+      "year_started": 2021
+    },
+    "results": {
+      "yield_before_t_ha": 2.1,
+      "yield_after_t_ha": 4.8,
+      "yield_increase_percent": 129,
+      "income_before_usd": 1260,
+      "income_after_usd": 5040,
+      "income_increase_percent": 300
+    },
+    "key_practices": [
+      "minimum_tillage",
+      "crop_rotation",
+      "cover_crops",
+      "precision_fertilizer_application"
+    ],
+    "challenges_overcome": [
+      "soil_degradation",
+      "erratic_rainfall",
+      "low_fertility"
+    ],
+    "replication_potential": "High in similar agro-ecological zones"
+  },
+  "drought_tolerant_variety_success": {
+    "location": "Masvingo Province",
+    "intervention": "Adoption of drought-tolerant hybrid SC407",
+    "results": {
+      "yield_traditional_variety_t_ha": 1.2,
+      "yield_improved_variety_t_ha": 2.8,
+      "water_use_efficiency_improvement": "40% better",
+      "risk_reduction": "Significant in dry years"
+    },
+    "adoption_factors": [
+      "seed_availability",
+      "extension_support",
+      "farmer_field_schools"
+    ],
+    "scaling_strategy": "Community seed multiplication"
+  },
+  "irrigation_development_success": {
+    "location": "Matabeleland South",
+    "technology": "Solar-powered drip irrigation",
+    "investment_usd": 15000,
+    "area_irrigated_ha": 3,
+    "results": {
+      "yield_rainfed_t_ha": 0.8,
+      "yield_irrigated_t_ha": 4.5,
+      "cropping_seasons": 2,
+      "annual_income_increase_usd": 8500
+    },
+    "payback_period_years": 2.5,
+    "sustainability_factors": [
+      "solar_power",
+      "efficient_water_use",
+      "market_access"
+    ]
+  },
+  "value_addition_success": {
+    "location": "Mashonaland East",
+    "intervention": "Small-scale milling and packaging",
+    "investment_usd": 5000,
+    "results": {
+      "price_raw_maize_usd_per_tonne": 335,
+      "price_processed_maize_usd_per_tonne": 450,
+      "value_addition_margin": "34% increase",
+      "employment_created": "5 part-time jobs"
+    },
+    "market_strategy": [
+      "direct_to_consumer",
+      "local_shops",
+      "institutional_sales"
+    ],
+    "replication_requirements": [
+      "processing_equipment",
+      "packaging_materials",
+      "market_development"
+    ]
+  },
+  "women_farmer_group_success": {
+    "location": "Manicaland Province",
+    "group_size": 25,
+    "intervention": [
+      "collective_marketing",
+      "bulk_input_purchase",
+      "shared_equipment"
+    ],
+    "results": {
+      "individual_yield_before_t_ha": 1.1,
+      "group_average_yield_t_ha": 2.3,
+      "cost_reduction_percent": 20,
+      "price_premium_percent": 15
+    },
+    "empowerment_outcomes": [
+      "increased_decision_making",
+      "improved_food_security",
+      "children_education"
+    ]
+  },
+  "scaling_lessons": {
+    "technical_factors": [
+      "appropriate_technology",
+      "training_quality",
+      "input_access"
+    ],
+    "social_factors": [
+      "community_buy_in",
+      "leadership",
+      "group_dynamics"
+    ],
+    "economic_factors": [
+      "market_access",
+      "credit_availability",
+      "profitability"
+    ],
+    "policy_factors": [
+      "government_support",
+      "regulatory_environment",
+      "extension_services"
+    ]
+  }
+}

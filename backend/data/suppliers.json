@@ -1,0 +1,330 @@
+{
+  "suppliers": [
+    {
+      "id": "SUP001",
+      "name": "SeedCo Zimbabwe",
+      "type": "Seeds & Chemicals",
+      "locations": ["Harare", "Bulawayo", "Mutare", "Masvingo"],
+      "contact": {
+        "phone": "+263 242 621621",
+        "email": "info@seedcogroup.com",
+        "website": "https://www.seedcogroup.com"
+      },
+      "products": {
+        "maize_seed": {
+          "varieties": ["SC403", "SC513", "SC627", "SC719"],
+          "price_per_10kg": 45,
+          "unit": "USD"
+        },
+        "soybean_seed": {
+          "varieties": ["SC Squire", "SC Safari", "SC Spike"],
+          "price_per_10kg": 65,
+          "unit": "USD"
+        },
+        "chemicals": {
+          "herbicides": true,
+          "insecticides": true,
+          "fungicides": true
+        }
+      },
+      "delivery": true,
+      "credit_facility": true
+    },
+    {
+      "id": "SUP002",
+      "name": "Windmill (Pvt) Ltd",
+      "type": "Seeds, Fertilizers & Chemicals",
+      "locations": ["Harare", "Bulawayo", "Gweru", "Kadoma"],
+      "contact": {
+        "phone": "+263 242 667791",
+        "email": "sales@windmill.co.zw",
+        "website": "https://www.windmill.co.zw"
+      },
+      "products": {
+        "maize_seed": {
+          "varieties": ["PAN413", "PAN53", "PAN67"],
+          "price_per_10kg": 42,
+          "unit": "USD"
+        },
+        "fertilizers": {
+          "compound_d": {
+            "price_per_50kg": 38,
+            "npk": "7-14-7"
+          },
+          "ammonium_nitrate": {
+            "price_per_50kg": 32,
+            "npk": "34.5-0-0"
+          },
+          "urea": {
+            "price_per_50kg": 35,
+            "npk": "46-0-0"
+          }
+        },
+        "chemicals": {
+          "herbicides": true,
+          "insecticides": true,
+          "fungicides": true
+        }
+      },
+      "delivery": true,
+      "credit_facility": true
+    },
+    {
+      "id": "SUP003",
+      "name": "ZFC (Zimbabwe Fertilizer Company)",
+      "type": "Fertilizers",
+      "locations": ["Harare", "Bulawayo", "Mutare", "Masvingo", "Gweru"],
+      "contact": {
+        "phone": "+263 242 621721",
+        "email": "marketing@zfc.co.zw",
+        "website": "https://www.zfc.co.zw"
+      },
+      "products": {
+        "fertilizers": {
+          "compound_d": {
+            "price_per_50kg": 36,
+            "npk": "7-14-7"
+          },
+          "compound_l": {
+            "price_per_50kg": 40,
+            "npk": "7-21-7"
+          },
+          "ammonium_nitrate": {
+            "price_per_50kg": 30,
+            "npk": "34.5-0-0"
+          },
+          "urea": {
+            "price_per_50kg": 33,
+            "npk": "46-0-0"
+          },
+          "compound_c": {
+            "price_per_50kg": 38,
+            "npk": "6-18-6"
+          }
+        }
+      },
+      "delivery": true,
+      "credit_facility": false,
+      "bulk_discount": true
+    },
+    {
+      "id": "SUP004",
+      "name": "Omnia Zimbabwe",
+      "type": "Fertilizers & Chemicals",
+      "locations": ["Harare", "Bulawayo"],
+      "contact": {
+        "phone": "+263 242 745800",
+        "email": "zimbabwe@omnia.co.za",
+        "website": "https://www.omnia.co.za"
+      },
+      "products": {
+        "fertilizers": {
+          "compound_d": {
+            "price_per_50kg": 37,
+            "npk": "7-14-7"
+          },
+          "limestone_ammonium_nitrate": {
+            "price_per_50kg": 31,
+            "npk": "28-0-0"
+          },
+          "urea": {
+            "price_per_50kg": 34,
+            "npk": "46-0-0"
+          }
+        },
+        "chemicals": {
+          "herbicides": true,
+          "insecticides": true,
+          "fungicides": true,
+          "growth_regulators": true
+        }
+      },
+      "delivery": true,
+      "credit_facility": true
+    },
+    {
+      "id": "SUP005",
+      "name": "Bayer Zimbabwe",
+      "type": "Seeds & Chemicals",
+      "locations": ["Harare", "Bulawayo"],
+      "contact": {
+        "phone": "+263 242 708181",
+        "email": "bayer.zimbabwe@bayer.com",
+        "website": "https://www.bayer.com/en/zw"
+      },
+      "products": {
+        "maize_seed": {
+          "varieties": ["Dekalb DKC8033", "Dekalb DKC8073"],
+          "price_per_10kg": 48,
+          "unit": "USD"
+        },
+        "cotton_seed": {
+          "varieties": ["Deltapine varieties"],
+          "price_per_5kg": 25,
+          "unit": "USD"
+        },
+        "chemicals": {
+          "herbicides": ["Basta", "Laudis", "Adengo"],
+          "insecticides": ["Decis", "Movento"],
+          "fungicides": ["Sphere", "Prosaro"]
+        }
+      },
+      "delivery": true,
+      "credit_facility": false
+    },
+    {
+      "id": "SUP006",
+      "name": "Klein Karoo Zimbabwe",
+      "type": "Seeds",
+      "locations": ["Harare", "Bulawayo", "Gweru"],
+      "contact": {
+        "phone": "+263 242 575757",
+        "email": "sales@kkzim.co.zw",
+        "website": "https://www.kkseeds.co.za"
+      },
+      "products": {
+        "maize_seed": {
+          "varieties": ["KKS2281", "KKS3406", "KKS4407"],
+          "price_per_10kg": 40,
+          "unit": "USD"
+        },
+        "soybean_seed": {
+          "varieties": ["Solitaire", "Soprano"],
+          "price_per_10kg": 60,
+          "unit": "USD"
+        },
+        "cotton_seed": {
+          "varieties": ["Various"],
+          "price_per_5kg": 22,
+          "unit": "USD"
+        }
+      },
+      "delivery": true,
+      "credit_facility": true
+    },
+    {
+      "id": "SUP007",
+      "name": "Syngenta Zimbabwe",
+      "type": "Seeds & Chemicals",
+      "locations": ["Harare"],
+      "contact": {
+        "phone": "+263 242 308030",
+        "email": "syngenta.zimbabwe@syngenta.com",
+        "website": "https://www.syngenta.com.zw"
+      },
+      "products": {
+        "maize_seed": {
+          "varieties": ["NK78", "NK82"],
+          "price_per_10kg": 46,
+          "unit": "USD"
+        },
+        "wheat_seed": {
+          "varieties": ["Falcon", "Robin"],
+          "price_per_10kg": 55,
+          "unit": "USD"
+        },
+        "chemicals": {
+          "herbicides": ["Gramoxone", "Dual Gold"],
+          "insecticides": ["Karate", "Actara"],
+          "fungicides": ["Amistar", "Score"]
+        }
+      },
+      "delivery": true,
+      "credit_facility": false
+    },
+    {
+      "id": "SUP008",
+      "name": "Cottco (Cotton Company of Zimbabwe)",
+      "type": "Cotton Inputs & Buyback",
+      "locations": ["Harare", "Gokwe", "Kadoma", "Chiredzi"],
+      "contact": {
+        "phone": "+263 242 629570",
+        "email": "info@cottco.co.zw",
+        "website": "https://www.cottco.co.zw"
+      },
+      "products": {
+        "cotton_seed": {
+          "varieties": ["Quton varieties"],
+          "price_per_5kg": 20,
+          "unit": "USD"
+        },
+        "cotton_chemicals": {
+          "herbicides": true,
+          "insecticides": true
+        },
+        "fertilizers": {
+          "compound_d": {
+            "price_per_50kg": 37,
+            "npk": "7-14-7"
+          }
+        }
+      },
+      "contract_farming": true,
+      "buyback_guarantee": true,
+      "delivery": true,
+      "credit_facility": true
+    },
+    {
+      "id": "SUP009",
+      "name": "TIMB Tobacco Research Board",
+      "type": "Tobacco Inputs",
+      "locations": ["Harare", "Chinhoyi"],
+      "contact": {
+        "phone": "+263 242 573701",
+        "email": "research@timb.co.zw",
+        "website": "https://www.timb.co.zw"
+      },
+      "products": {
+        "tobacco_seed": {
+          "varieties": ["Kutsaga varieties", "TRB varieties"],
+          "price_per_gram": 2.5,
+          "unit": "USD"
+        },
+        "fertilizers": {
+          "tobacco_specific": true
+        },
+        "chemicals": {
+          "sucker_control": true,
+          "pest_control": true
+        }
+      },
+      "technical_support": true,
+      "delivery": false,
+      "credit_facility": false
+    },
+    {
+      "id": "SUP010",
+      "name": "Farm & City Centre",
+      "type": "General Agricultural Supplies",
+      "locations": ["Harare", "Bulawayo", "Mutare", "Gweru", "Masvingo", "Kwekwe"],
+      "contact": {
+        "phone": "+263 242 741181",
+        "email": "sales@farmandcitycentre.co.zw",
+        "website": "https://www.farmandcitycentre.co.zw"
+      },
+      "products": {
+        "equipment": {
+          "hand_tools": true,
+          "irrigation": true,
+          "sprayers": true
+        },
+        "seeds": {
+          "vegetables": true,
+          "pasture": true
+        },
+        "fertilizers": {
+          "various": true
+        },
+        "chemicals": {
+          "herbicides": true,
+          "insecticides": true,
+          "fungicides": true
+        }
+      },
+      "delivery": true,
+      "credit_facility": true
+    }
+  ],
+  "last_updated": "2025-10",
+  "notes": "Prices are indicative and subject to change. Contact suppliers directly for current pricing and availability. Credit facilities typically require application and approval."
+}

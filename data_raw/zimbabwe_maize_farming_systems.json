@@ -1,0 +1,95 @@
+{
+  "classification": "By land tenure and farm size",
+  "systems": {
+    "large_scale_commercial": {
+      "area_ha": 19006,
+      "yield_t_ha": 3.1,
+      "production_mt": 58919,
+      "characteristics": [
+        "mechanized",
+        "high_input",
+        "commercial_oriented"
+      ],
+      "productivity_ranking": 1
+    },
+    "a2_farms": {
+      "area_ha": 173831,
+      "yield_t_ha": 2.19,
+      "production_mt": 380429,
+      "characteristics": [
+        "medium_scale",
+        "resettlement",
+        "commercial_potential"
+      ],
+      "productivity_ranking": 2
+    },
+    "a1_farms": {
+      "area_ha": 353058,
+      "yield_t_ha": 1.82,
+      "production_mt": 642466,
+      "national_contribution_percent": 28,
+      "characteristics": [
+        "small_scale_resettlement",
+        "main_contributor"
+      ],
+      "productivity_ranking": 3
+    },
+    "old_resettlement": {
+      "area_ha": 164762,
+      "yield_t_ha": 1.54,
+      "production_mt": 253734,
+      "characteristics": [
+        "established_resettlement",
+        "moderate_productivity"
+      ],
+      "productivity_ranking": 4
+    },
+    "small_scale_commercial": {
+      "area_ha": 47702,
+      "yield_t_ha": 1.18,
+      "production_mt": 56288,
+      "characteristics": [
+        "small_commercial",
+        "market_oriented"
+      ],
+      "productivity_ranking": 5
+    },
+    "communal_areas": {
+      "area_ha": 1047448,
+      "area_share_percent": 56.9,
+      "yield_t_ha": 0.85,
+      "production_mt": 889154,
+      "characteristics": [
+        "subsistence_oriented",
+        "low_input",
+        "largest_area"
+      ],
+      "productivity_ranking": 6,
+      "challenges": [
+        "limited_resources",
+        "poor_infrastructure"
+      ]
+    },
+    "peri_urban": {
+      "area_ha": 33567,
+      "yield_t_ha": 0.36,
+      "production_mt": 12084,
+      "characteristics": [
+        "urban_fringe",
+        "part_time_farming"
+      ],
+      "productivity_ranking": 7,
+      "note": "Lowest yields"
+    }
+  },
+  "productivity_analysis": {
+    "yield_gap": {
+      "highest_lowest_ratio": 8.6,
+      "improvement_potential": "Significant through technology transfer"
+    },
+    "area_vs_productivity": {
+      "communal_dominance": "56.9% of area but only 38.8% of production",
+      "commercial_efficiency": "LSCF: 1% of area produces 2.6% of output"
+    }
+  }
+}

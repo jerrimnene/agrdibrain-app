@@ -1,0 +1,97 @@
+{
+  "climate_overview": {
+    "total_adequate_rainfall_percent": 37,
+    "climate_zones": {
+      "reliable_rainfall_regions": [
+        "I",
+        "II"
+      ],
+      "moderate_rainfall_regions": [
+        "III"
+      ],
+      "marginal_rainfall_regions": [
+        "IV",
+        "V"
+      ]
+    }
+  },
+  "rainfall_patterns": {
+    "region_I": {
+      "annual_rainfall_mm": ">1050",
+      "reliability": "Very high",
+      "growing_seasons": 2,
+      "drought_frequency": "Rare"
+    },
+    "region_II": {
+      "annual_rainfall_mm": "700-1050",
+      "reliability": "High",
+      "growing_seasons": 1,
+      "drought_frequency": "Occasional (1 in 5 years)"
+    },
+    "region_III": {
+      "annual_rainfall_mm": "500-750",
+      "reliability": "Moderate",
+      "drought_frequency": "Frequent (1 in 3 years)",
+      "mid_season_droughts": "Common"
+    },
+    "region_IV": {
+      "annual_rainfall_mm": "450-600",
+      "reliability": "Low",
+      "drought_frequency": "Very frequent (2 in 3 years)",
+      "risk_level": "High"
+    },
+    "region_V": {
+      "annual_rainfall_mm": "<500",
+      "reliability": "Very low",
+      "drought_frequency": "Almost annual",
+      "risk_level": "Extreme"
+    }
+  },
+  "season_2024_25_analysis": {
+    "onset": "Delayed by 2-4 weeks",
+    "early_season": "Dry conditions, crop stress",
+    "mid_season": "Good recovery with adequate rains",
+    "late_season": "Favorable conditions",
+    "overall_impact": "261% production increase despite early challenges",
+    "extreme_events": [
+      "early_drought",
+      "localized_flooding",
+      "hail_damage"
+    ]
+  },
+  "climate_change_trends": {
+    "temperature": {
+      "trend": "Increasing",
+      "rate_celsius_per_decade": "0.2-0.3",
+      "heat_stress_days": "Increasing frequency"
+    },
+    "rainfall": {
+      "trend": "More variable",
+      "dry_spells": "Longer and more frequent",
+      "intense_events": "More common",
+      "season_length": "Shorter overall"
+    }
+  },
+  "risk_management_strategies": {
+    "early_warning_systems": {
+      "seasonal_forecasts": "Available 3-6 months ahead",
+      "drought_monitoring": "Real-time satellite data",
+      "flood_alerts": "Community-based systems"
+    },
+    "adaptation_measures": {
+      "drought_tolerant_varieties": [
+        "SC407",
+        "ZS233",
+        "PAN6777"
+      ],
+      "conservation_agriculture": "Water retention and soil health",
+      "supplementary_irrigation": "Critical for marginal areas",
+      "crop_diversification": "Risk spreading strategy"
+    },
+    "insurance_options": {
+      "weather_index_insurance": "Available for smallholders",
+      "crop_insurance": "Commercial farms",
+      "livestock_insurance": "Drought protection"
+    }
+  }
+}

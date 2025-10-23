@@ -1,0 +1,119 @@
+{
+  "major_pests": {
+    "fall_armyworm": {
+      "scientific_name": "Spodoptera frugiperda",
+      "economic_threshold": "2-3 larvae per plant",
+      "damage_potential": "Up to 70% yield loss",
+      "management": {
+        "chemical_control": [
+          "Chlorantraniliprole",
+          "Emamectin benzoate"
+        ],
+        "biological_control": [
+          "Telenomus remus",
+          "Cotesia icipe"
+        ],
+        "cultural_practices": [
+          "early_planting",
+          "crop_rotation",
+          "field_hygiene"
+        ]
+      },
+      "monitoring": "Weekly scouting during vegetative stage"
+    },
+    "stem_borers": {
+      "species": [
+        "Busseola fusca",
+        "Chilo partellus"
+      ],
+      "damage_signs": "Dead hearts, stem tunneling",
+      "management": {
+        "resistant_varieties": [
+          "ZS265",
+          "SC627"
+        ],
+        "biological_control": [
+          "Cotesia sesamiae"
+        ],
+        "chemical_control": "Carbofuran granules at planting"
+      }
+    },
+    "cutworms": {
+      "damage_period": "First 2-4 weeks after emergence",
+      "management": {
+        "preventive": "Clean cultivation, destroy crop residues",
+        "chemical": "Chlorpyrifos soil treatment",
+        "physical": "Collar protection around plants"
+      }
+    }
+  },
+  "major_diseases": {
+    "grey_leaf_spot": {
+      "pathogen": "Cercospora zeae-maydis",
+      "conditions": "High humidity, warm temperatures",
+      "yield_impact": "20-60% loss",
+      "management": {
+        "resistant_varieties": [
+          "ZS263",
+          "PAN53"
+        ],
+        "fungicides": [
+          "Propiconazole",
+          "Azoxystrobin"
+        ],
+        "cultural": [
+          "crop_rotation",
+          "residue_management"
+        ]
+      }
+    },
+    "common_rust": {
+      "pathogen": "Puccinia sorghi",
+      "symptoms": "Orange pustules on leaves",
+      "management": {
+        "resistant_varieties": [
+          "SC635",
+          "ZS255"
+        ],
+        "fungicides": "Triazole compounds",
+        "timing": "Early application critical"
+      }
+    },
+    "northern_corn_leaf_blight": {
+      "pathogen": "Exserohilum turcicum",
+      "yield_impact": "15-30% in susceptible varieties",
+      "management": {
+        "genetic_resistance": "Most effective",
+        "fungicides": "Strobilurin compounds",
+        "cultural": "Crop rotation with non-grasses"
+      }
+    }
+  },
+  "integrated_management_calendar": {
+    "pre_planting": [
+      "field_sanitation",
+      "resistant_variety_selection",
+      "soil_treatment"
+    ],
+    "planting_emergence": [
+      "seed_treatment",
+      "cutworm_monitoring",
+      "stand_establishment"
+    ],
+    "vegetative_stage": [
+      "fall_armyworm_scouting",
+      "disease_monitoring",
+      "timely_spraying"
+    ],
+    "reproductive_stage": [
+      "late_season_pest_control",
+      "disease_prevention",
+      "harvest_timing"
+    ]
+  },
+  "economic_thresholds": {
+    "fall_armyworm": "2-3 larvae per plant or 20% plants damaged",
+    "stem_borers": "10% dead hearts or 1 egg mass per 5 plants",
+    "diseases": "First appearance on lower leaves (preventive treatment)"
+  }
+}

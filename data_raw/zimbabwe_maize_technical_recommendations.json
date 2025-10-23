@@ -1,0 +1,102 @@
+{
+  "soil_fertility_management": {
+    "soil_testing": {
+      "recommended_frequency": "Every 2-3 years",
+      "key_parameters": [
+        "pH",
+        "N",
+        "P",
+        "K",
+        "organic_matter"
+      ],
+      "cost_usd": "15-25 per sample",
+      "interpretation": "Professional agronomist consultation recommended"
+    },
+    "fertilizer_recommendations_by_region": {
+      "region_I": {
+        "basal_kg_ha": "300-400 (NPK 7:14:7)",
+        "top_dressing_kg_ha": "200-250 (AN 34.5%)",
+        "lime_kg_ha": "1000-2000 (if pH < 5.5)",
+        "organic_matter_t_ha": "5-10"
+      },
+      "region_II": {
+        "basal_kg_ha": "250-350 (NPK 7:14:7)",
+        "top_dressing_kg_ha": "150-200 (AN 34.5%)",
+        "lime_kg_ha": "500-1500",
+        "organic_matter_t_ha": "3-8"
+      },
+      "region_III": {
+        "basal_kg_ha": "200-300 (NPK 7:14:7)",
+        "top_dressing_kg_ha": "100-150 (AN 34.5%)",
+        "lime_kg_ha": "500-1000",
+        "organic_matter_t_ha": "2-5",
+        "note": "Risk-adjusted fertilization based on seasonal forecast"
+      }
+    },
+    "organic_amendments": {
+      "cattle_manure": "10-20 tonnes per hectare",
+      "compost": "5-10 tonnes per hectare",
+      "green_manure": "Mucuna, cowpeas, groundnuts in rotation",
+      "benefits": [
+        "soil_structure",
+        "water_retention",
+        "nutrient_release",
+        "microbial_activity"
+      ]
+    }
+  },
+  "water_management": {
+    "irrigation_requirements_by_region": {
+      "region_III": {
+        "supplementary_irrigation_mm": "200-350",
+        "critical_periods": [
+          "tasseling",
+          "grain_filling"
+        ],
+        "scheduling": "Based on soil moisture monitoring"
+      },
+      "region_IV_V": {
+        "full_irrigation_mm": "400-600",
+        "system_recommendation": "Drip irrigation for efficiency",
+        "water_source": "Boreholes, dams, rivers"
+      }
+    },
+    "conservation_practices": {
+      "mulching": "Crop residues, grass, plastic mulch",
+      "contour_plowing": "Slope areas to prevent erosion",
+      "conservation_tillage": "Minimum disturbance, permanent soil cover",
+      "water_harvesting": "In-field rainwater collection"
+    }
+  },
+  "planting_recommendations": {
+    "timing_by_region": {
+      "region_I": "November-December (main), March-April (second season)",
+      "region_II": "November-December",
+      "region_III": "November-December (early planting preferred)",
+      "region_IV_V": "November (immediately after first effective rains)"
+    },
+    "plant_spacing": {
+      "row_spacing_cm": "75-90",
+      "plant_spacing_cm": "25-30 (high potential), 30-40 (marginal areas)",
+      "population_plants_ha": "28000-53000 depending on variety and region"
+    }
+  },
+  "harvest_and_storage": {
+    "harvest_indicators": {
+      "physiological_maturity": "Black layer formation",
+      "moisture_content": "25-30% for harvesting, 14% for storage",
+      "visual_cues": "Husks dry and brown, kernels hard"
+    },
+    "drying_methods": {
+      "field_drying": "On plant until 20-25% moisture",
+      "crib_drying": "Traditional, good air circulation",
+      "mechanical_drying": "Commercial operations, controlled conditions"
+    },
+    "storage_options": {
+      "traditional_granaries": "Clay pots, thatched structures",
+      "improved_granaries": "Metal silos, hermetic bags",
+      "commercial_storage": "Warehouses with fumigation",
+      "pest_control": "Integrated approach, minimal chemical use"
+    }
+  }
+}

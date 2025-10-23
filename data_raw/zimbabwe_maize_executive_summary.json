@@ -1,0 +1,35 @@
+{
+  "document_info": {
+    "title": "MAIZE PRODUCTION IN ZIMBABWE: COMPREHENSIVE REGIONAL ANALYSIS",
+    "season": "2024/25",
+    "analysis_date": "2025-07-23T23:49:33.786641",
+    "source": "Zimbabwe Agricultural Statistics",
+    "document_type": "Technical Report"
+  },
+  "national_production_summary": {
+    "total_production_mt": 2293556,
+    "total_area_ha": 1840000,
+    "national_average_yield_t_ha": 1.25,
+    "year_on_year_increase_percent": 261,
+    "cereal_production_share_percent": 70,
+    "key_achievement": "Remarkable recovery from drought-affected previous season"
+  },
+  "regional_distribution": {
+    "primary_production_regions": [
+      "Natural Region I",
+      "Natural Region II",
+      "Natural Region III"
+    ],
+    "marginal_regions": [
+      "Natural Region IV",
+      "Natural Region V"
+    ],
+    "irrigation_dependency": "Essential for Regions IV and V"
+  },
+  "farming_system_performance": {
+    "large_scale_commercial_yield_t_ha": 3.1,
+    "communal_areas_yield_t_ha": 0.85,
+    "yield_gap_ratio": 3.65,
+    "improvement_potential": "Significant through technology adoption"
+  }
+}

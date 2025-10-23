@@ -1,0 +1,126 @@
+{
+  "classification": "By natural region suitability",
+  "seed_characteristics": {
+    "hybrid_advantages": [
+      "higher_yields",
+      "disease_resistance",
+      "uniformity"
+    ],
+    "opv_advantages": [
+      "farmer_saved_seed",
+      "local_adaptation",
+      "lower_cost"
+    ],
+    "maturity_classes": [
+      "short_season_90-110_days",
+      "medium_season_120-140_days",
+      "long_season_140-160_days"
+    ]
+  },
+  "regional_recommendations": {
+    "region_I": {
+      "recommended_hybrids": [
+        "ZS265",
+        "PAN67",
+        "SC719",
+        "ZS271"
+      ],
+      "recommended_opvs": [
+        "Hickory_King",
+        "local_white_varieties"
+      ],
+      "planting_density_plants_ha": "37000-53000",
+      "maturity_preference": "Medium to long season"
+    },
+    "region_II": {
+      "recommended_hybrids": [
+        "ZS263",
+        "PAN53",
+        "SC627",
+        "ZS243"
+      ],
+      "recommended_opvs": [
+        "ZS225",
+        "local_adapted_varieties"
+      ],
+      "planting_density_plants_ha": "32000-45000",
+      "maturity_preference": "Medium season varieties"
+    },
+    "region_III": {
+      "recommended_hybrids": [
+        "SC635",
+        "PAN4M-19",
+        "ZS255",
+        "SC513"
+      ],
+      "recommended_opvs": [
+        "ZS225",
+        "drought_tolerant_local"
+      ],
+      "planting_density_plants_ha": "28000-37000",
+      "maturity_preference": "Short to medium season"
+    },
+    "region_IV": {
+      "recommended_hybrids": [
+        "SC407",
+        "ZS233",
+        "PAN6777",
+        "drought_tolerant_hybrids"
+      ],
+      "recommended_opvs": [
+        "ZS233",
+        "traditional_drought_varieties"
+      ],
+      "planting_density_plants_ha": "22000-32000",
+      "maturity_preference": "Short season, drought tolerant"
+    },
+    "region_V": {
+      "recommended_varieties": [
+        "traditional_sorghum",
+        "pearl_millet",
+        "drought_cereals"
+      ],
+      "maize_suitability": "Limited to irrigation",
+      "alternative_crops": [
+        "sorghum",
+        "millet",
+        "cowpeas"
+      ]
+    }
+  },
+  "variety_characteristics": {
+    "ZS263": {
+      "type": "Hybrid",
+      "maturity_days": 135,
+      "yield_potential_t_ha": "6-8",
+      "disease_resistance": [
+        "GLS",
+        "MSV"
+      ],
+      "regions": [
+        "I",
+        "II"
+      ]
+    },
+    "SC635": {
+      "type": "Hybrid",
+      "maturity_days": 125,
+      "yield_potential_t_ha": "4-6",
+      "drought_tolerance": "Moderate",
+      "regions": [
+        "II",
+        "III"
+      ]
+    },
+    "ZS233": {
+      "type": "OPV",
+      "maturity_days": 110,
+      "yield_potential_t_ha": "2-4",
+      "drought_tolerance": "Good",
+      "regions": [
+        "III",
+        "IV"
+      ]
+    }
+  }
+}

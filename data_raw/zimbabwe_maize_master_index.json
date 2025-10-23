@@ -1,0 +1,40 @@
+{
+  "document_source": {
+    "title": "MAIZE PRODUCTION IN ZIMBABWE: COMPREHENSIVE REGIONAL ANALYSIS",
+    "file_url": "https://page.gensparksite.com/get_upload_url/c52e1178104e3e671b6ea3b22e1b6c99ca1d3da5781c7f13fe2139be1432ffe1/default/27eb0c7b-1a6f-4781-805e-112fd18704bb",
+    "season": "2024/25",
+    "processing_date": "2025-07-23T23:52:25.763376"
+  },
+  "json_files_overview": {
+    "total_files": 12,
+    "total_size_bytes": 30965,
+    "validation_status": "All files valid"
+  },
+  "file_descriptions": {
+    "zimbabwe_maize_executive_summary.json": "National production overview, key statistics, and regional distribution summary",
+    "zimbabwe_maize_natural_regions.json": "Detailed analysis of Zimbabwe's 5 natural regions (I-V) with agricultural potential",
+    "zimbabwe_maize_provincial_data.json": "Province-by-province production data including area, yield, and output statistics",
+    "zimbabwe_maize_farming_systems.json": "Analysis by farming system: LSCF, A1, A2, communal, and other tenure types",
+    "zimbabwe_maize_input_costs_economics.json": "Comprehensive input costs, break-even analysis, and economic indicators",
+    "zimbabwe_maize_varieties_cultivars.json": "Recommended maize varieties by region with characteristics and planting recommendations",
+    "zimbabwe_maize_market_prices_marketing.json": "Market prices, trading channels, seasonal trends, and value addition opportunities",
+    "zimbabwe_maize_government_support.json": "Government programs including Pfumvudza, Command Agriculture, and special initiatives",
+    "zimbabwe_maize_climate_risk_management.json": "Climate patterns, drought risk, and adaptation strategies by region",
+    "zimbabwe_maize_pest_disease_management.json": "Major pests and diseases with integrated management strategies",
+    "zimbabwe_maize_success_stories.json": "Case studies and farmer success stories from across different regions",
+    "zimbabwe_maize_technical_recommendations.json": "Best practices for soil fertility, water management, planting, and post-harvest handling"
+  },
+  "data_coverage": {
+    "geographic_coverage": "All 10 provinces and 5 natural regions of Zimbabwe",
+    "farming_systems": "All major land tenure and farm size categories",
+    "value_chain": "Production, processing, marketing, and policy support",
+    "time_period": "2024/25 season with historical context and trends"
+  },
+  "usage_recommendations": {
+    "researchers": "Use provincial_data.json and farming_systems.json for statistical analysis",
+    "policy_makers": "Focus on government_support.json and climate_risk_management.json",
+    "farmers_extension": "Refer to technical_recommendations.json and varieties_cultivars.json",
+    "development_organizations": "Utilize success_stories.json and input_costs_economics.json",
+    "investors_traders": "Analyze market_prices_marketing.json and natural_regions.json"
+  }
+}

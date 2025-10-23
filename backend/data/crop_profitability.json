@@ -1,0 +1,126 @@
+{
+  "crops": {
+    "maize": {
+      "name": "Maize",
+      "regions": ["Region I", "Region IIa", "Region IIb", "Region III"],
+      "yield_per_ha": {
+        "Region I": 6.5,
+        "Region IIa": 5.5,
+        "Region IIb": 4.5,
+        "Region III": 3.0
+      },
+      "price_per_tonne_usd": 350,
+      "costs_per_ha_usd": {
+        "seed": 120,
+        "fertilizer": 450,
+        "chemicals": 80,
+        "labor": 200,
+        "fuel_machinery": 150,
+        "transport": 50,
+        "other": 50
+      },
+      "total_cost_per_ha": 1100,
+      "break_even_yield_tonnes": 3.14,
+      "notes": "Prices vary by season. Premium maize fetches higher prices."
+    },
+    "tobacco": {
+      "name": "Tobacco (Flue-cured)",
+      "regions": ["Mashonaland Central", "Mashonaland East", "Mashonaland West"],
+      "yield_per_ha": {
+        "Mashonaland Central": 2.2,
+        "Mashonaland East": 2.0,
+        "Mashonaland West": 2.1
+      },
+      "price_per_kg_usd": 4.5,
+      "costs_per_ha_usd": {
+        "seed": 50,
+        "fertilizer": 800,
+        "chemicals": 400,
+        "labor": 1200,
+        "fuel_curing": 600,
+        "transport": 100,
+        "other": 150
+      },
+      "total_cost_per_ha": 3300,
+      "break_even_yield_kg": 733,
+      "notes": "High labor intensive. Requires curing barns. Export quality fetches premium."
+    },
+    "cotton": {
+      "name": "Cotton",
+      "regions": ["Gokwe", "Muzarabani", "Chiredzi", "Lowveld"],
+      "yield_per_ha": {
+        "Gokwe": 2.5,
+        "Muzarabani": 2.2,
+        "Chiredzi": 2.0,
+        "Lowveld": 1.8
+      },
+      "price_per_kg_usd": 0.85,
+      "costs_per_ha_usd": {
+        "seed": 80,
+        "fertilizer": 300,
+        "chemicals": 250,
+        "labor": 350,
+        "fuel_machinery": 100,
+        "transport": 40,
+        "other": 30
+      },
+      "total_cost_per_ha": 1150,
+      "break_even_yield_kg": 1353,
+      "notes": "Contract farming common. GMB and private buyers available."
+    },
+    "wheat": {
+      "name": "Wheat",
+      "regions": ["Mashonaland Central", "Midlands (irrigated)", "Manicaland"],
+      "yield_per_ha": {
+        "Mashonaland Central": 5.0,
+        "Midlands (irrigated)": 4.5,
+        "Manicaland": 4.0
+      },
+      "price_per_tonne_usd": 400,
+      "costs_per_ha_usd": {
+        "seed": 150,
+        "fertilizer": 500,
+        "chemicals": 100,
+        "irrigation": 300,
+        "labor": 180,
+        "fuel_machinery": 120,
+        "transport": 50,
+        "other": 50
+      },
+      "total_cost_per_ha": 1450,
+      "break_even_yield_tonnes": 3.63,
+      "notes": "Winter crop. Requires irrigation in most areas."
+    },
+    "soybean": {
+      "name": "Soybean",
+      "regions": ["Region IIa", "Region IIb", "Midlands"],
+      "yield_per_ha": {
+        "Region IIa": 2.5,
+        "Region IIb": 2.0,
+        "Midlands": 1.8
+      },
+      "price_per_tonne_usd": 550,
+      "costs_per_ha_usd": {
+        "seed": 180,
+        "fertilizer": 200,
+        "chemicals": 150,
+        "inoculant": 30,
+        "labor": 150,
+        "fuel_machinery": 120,
+        "transport": 40,
+        "other": 30
+      },
+      "total_cost_per_ha": 900,
+      "break_even_yield_tonnes": 1.64,
+      "notes": "High protein demand. Growing export market."
+    }
+  },
+  "currency": "USD",
+  "last_updated": "2025-10",
+  "data_sources": [
+    "ZimStat Agricultural Statistics",
+    "Tobacco Industry Marketing Board (TIMB)",
+    "Commercial Farmers Union",
+    "Grain Marketing Board"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "programs_overview": {
+    "total_beneficiaries": "Over 3.5 million households",
+    "budget_allocation_usd": "500+ million annually",
+    "implementation_agencies": [
+      "AGRITEX",
+      "AFC",
+      "GMB",
+      "provincial_offices"
+    ]
+  },
+  "pfumvudza_intwasa": {
+    "target_beneficiaries": "3.5 million households",
+    "package_contents": {
+      "maize_seed_kg": 3,
+      "basal_fertilizer_kg": 50,
+      "top_dressing_kg": 50,
+      "lime_kg": 50,
+      "technical_training": "Included"
+    },
+    "plot_size": "0.25 hectares (quarter acre)",
+    "expected_yield_t_ha": "3-5",
+    "cost_per_household_usd": "120-150",
+    "implementation": {
+      "selection_criteria": [
+        "rural_households",
+        "land_availability",
+        "commitment"
+      ],
+      "training_components": [
+        "conservation_agriculture",
+        "proper_spacing",
+        "fertilizer_application"
+      ],
+      "monitoring": "Regular extension visits and yield assessments"
+    }
+  },
+  "command_agriculture": {
+    "target_farmers": [
+      "A1",
+      "A2",
+      "small_scale_commercial"
+    ],
+    "loan_products": {
+      "input_loans": {
+        "amount_usd_per_ha": "400-800",
+        "interest_rate_percent": "5-8",
+        "repayment": "In grain equivalent or cash"
+      },
+      "mechanization_support": {
+        "subsidy_percent": 50,
+        "equipment_types": [
+          "tractors",
+          "planters",
+          "harvesters"
+        ]
+      }
+    },
+    "requirements": {
+      "minimum_area_ha": 5,
+      "collateral": [
+        "land_tenure",
+        "crop_insurance",
+        "group_guarantee"
+      ],
+      "technical_plan": "Approved production plan"
+    }
+  },
+  "special_programs": {
+    "youth_agriculture": {
+      "age_range": "18-35 years",
+      "support_package": [
+        "land_access",
+        "inputs",
+        "training",
+        "marketing"
+      ],
+      "budget_allocation_usd": "50 million"
+    },
+    "women_farmers": {
+      "target": "Women-headed households",
+      "support": [
+        "inputs",
+        "training",
+        "equipment_access"
+      ],
+      "special_provisions": [
+        "childcare_during_training",
+        "flexible_schedules"
+      ]
+    },
+    "mechanization_subsidies": {
+      "subsidy_rate_percent": 50,
+      "eligible_equipment": [
+        "tractors",
+        "planters",
+        "combine_harvesters"
+      ],
+      "financing_options": [
+        "hire_purchase",
+        "lease_agreements"
+      ]
+    }
+  }
+}

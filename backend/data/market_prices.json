@@ -1,0 +1,342 @@
+{
+  "markets": {
+    "mbare_musika": {
+      "name": "Mbare Musika",
+      "city": "Harare",
+      "province": "Harare",
+      "type": "wholesale",
+      "prices": {
+        "maize": {
+          "name": "Maize (White)",
+          "unit": "per 50kg bag",
+          "price_usd": 18.50,
+          "price_zwl": 28000,
+          "last_updated": "2025-10-22"
+        },
+        "maize_meal": {
+          "name": "Maize Meal (Roller)",
+          "unit": "per 10kg",
+          "price_usd": 5.20,
+          "price_zwl": 8000,
+          "last_updated": "2025-10-22"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "unit": "per crate",
+          "price_usd": 12.00,
+          "price_zwl": 18500,
+          "last_updated": "2025-10-22"
+        },
+        "onions": {
+          "name": "Onions",
+          "unit": "per 10kg",
+          "price_usd": 8.50,
+          "price_zwl": 13000,
+          "last_updated": "2025-10-22"
+        },
+        "potatoes": {
+          "name": "Potatoes",
+          "unit": "per 10kg",
+          "price_usd": 7.00,
+          "price_zwl": 11000,
+          "last_updated": "2025-10-22"
+        },
+        "cabbage": {
+          "name": "Cabbage",
+          "unit": "per head",
+          "price_usd": 1.50,
+          "price_zwl": 2300,
+          "last_updated": "2025-10-22"
+        },
+        "rape": {
+          "name": "Rape (Vegetable)",
+          "unit": "per bundle",
+          "price_usd": 0.50,
+          "price_zwl": 800,
+          "last_updated": "2025-10-22"
+        },
+        "beans": {
+          "name": "Sugar Beans",
+          "unit": "per kg",
+          "price_usd": 2.80,
+          "price_zwl": 4300,
+          "last_updated": "2025-10-22"
+        },
+        "groundnuts": {
+          "name": "Groundnuts",
+          "unit": "per kg",
+          "price_usd": 3.50,
+          "price_zwl": 5400,
+          "last_updated": "2025-10-22"
+        },
+        "chicken": {
+          "name": "Chicken (Live)",
+          "unit": "per bird",
+          "price_usd": 5.00,
+          "price_zwl": 7700,
+          "last_updated": "2025-10-22"
+        }
+      }
+    },
+    "bulawayo_renkini": {
+      "name": "Renkini Market",
+      "city": "Bulawayo",
+      "province": "Bulawayo",
+      "type": "wholesale",
+      "prices": {
+        "maize": {
+          "name": "Maize (White)",
+          "unit": "per 50kg bag",
+          "price_usd": 19.00,
+          "price_zwl": 29000,
+          "last_updated": "2025-10-22"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "unit": "per crate",
+          "price_usd": 13.00,
+          "price_zwl": 20000,
+          "last_updated": "2025-10-22"
+        },
+        "onions": {
+          "name": "Onions",
+          "unit": "per 10kg",
+          "price_usd": 9.00,
+          "price_zwl": 14000,
+          "last_updated": "2025-10-22"
+        },
+        "potatoes": {
+          "name": "Potatoes",
+          "unit": "per 10kg",
+          "price_usd": 7.50,
+          "price_zwl": 11500,
+          "last_updated": "2025-10-22"
+        },
+        "groundnuts": {
+          "name": "Groundnuts",
+          "unit": "per kg",
+          "price_usd": 3.80,
+          "price_zwl": 5800,
+          "last_updated": "2025-10-22"
+        }
+      }
+    },
+    "mutare_sakubva": {
+      "name": "Sakubva Market",
+      "city": "Mutare",
+      "province": "Manicaland",
+      "type": "wholesale",
+      "prices": {
+        "maize": {
+          "name": "Maize (White)",
+          "unit": "per 50kg bag",
+          "price_usd": 17.50,
+          "price_zwl": 27000,
+          "last_updated": "2025-10-22"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "unit": "per crate",
+          "price_usd": 10.00,
+          "price_zwl": 15500,
+          "last_updated": "2025-10-22"
+        },
+        "potatoes": {
+          "name": "Potatoes",
+          "unit": "per 10kg",
+          "price_usd": 6.50,
+          "price_zwl": 10000,
+          "last_updated": "2025-10-22"
+        },
+        "beans": {
+          "name": "Sugar Beans",
+          "unit": "per kg",
+          "price_usd": 2.50,
+          "price_zwl": 4000,
+          "last_updated": "2025-10-22"
+        }
+      }
+    },
+    "gweru_kudzanai": {
+      "name": "Kudzanai Market",
+      "city": "Gweru",
+      "province": "Midlands",
+      "type": "wholesale",
+      "prices": {
+        "maize": {
+          "name": "Maize (White)",
+          "unit": "per 50kg bag",
+          "price_usd": 18.00,
+          "price_zwl": 27500,
+          "last_updated": "2025-10-22"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "unit": "per crate",
+          "price_usd": 11.50,
+          "price_zwl": 17500,
+          "last_updated": "2025-10-22"
+        },
+        "onions": {
+          "name": "Onions",
+          "unit": "per 10kg",
+          "price_usd": 8.00,
+          "price_zwl": 12500,
+          "last_updated": "2025-10-22"
+        }
+      }
+    },
+    "masvingo_central": {
+      "name": "Masvingo Central Market",
+      "city": "Masvingo",
+      "province": "Masvingo",
+      "type": "retail",
+      "prices": {
+        "maize": {
+          "name": "Maize (White)",
+          "unit": "per 50kg bag",
+          "price_usd": 19.50,
+          "price_zwl": 30000,
+          "last_updated": "2025-10-22"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "unit": "per crate",
+          "price_usd": 12.50,
+          "price_zwl": 19000,
+          "last_updated": "2025-10-22"
+        },
+        "groundnuts": {
+          "name": "Groundnuts",
+          "unit": "per kg",
+          "price_usd": 3.20,
+          "price_zwl": 5000,
+          "last_updated": "2025-10-22"
+        }
+      }
+    }
+  },
+  "provincial_averages": {
+    "Harare": {
+      "maize": 18.50,
+      "tomatoes": 12.00,
+      "onions": 8.50,
+      "potatoes": 7.00
+    },
+    "Bulawayo": {
+      "maize": 19.00,
+      "tomatoes": 13.00,
+      "onions": 9.00,
+      "potatoes": 7.50
+    },
+    "Manicaland": {
+      "maize": 17.50,
+      "tomatoes": 10.00,
+      "potatoes": 6.50,
+      "beans": 2.50
+    },
+    "Midlands": {
+      "maize": 18.00,
+      "tomatoes": 11.50,
+      "onions": 8.00
+    },
+    "Masvingo": {
+      "maize": 19.50,
+      "tomatoes": 12.50,
+      "groundnuts": 3.20
+    },
+    "Mashonaland Central": {
+      "maize": 17.00,
+      "tomatoes": 11.00,
+      "onions": 8.50
+    },
+    "Mashonaland East": {
+      "maize": 17.50,
+      "tomatoes": 11.50,
+      "potatoes": 7.00
+    },
+    "Mashonaland West": {
+      "maize": 18.00,
+      "tomatoes": 12.00,
+      "beans": 2.80
+    },
+    "Matabeleland North": {
+      "maize": 20.00,
+      "groundnuts": 4.00
+    },
+    "Matabeleland South": {
+      "maize": 21.00,
+      "groundnuts": 4.20
+    }
+  },
+  "commodities": [
+    {
+      "id": "maize",
+      "name": "Maize (White)",
+      "category": "grains",
+      "unit": "per 50kg bag"
+    },
+    {
+      "id": "maize_meal",
+      "name": "Maize Meal",
+      "category": "processed",
+      "unit": "per 10kg"
+    },
+    {
+      "id": "tomatoes",
+      "name": "Tomatoes",
+      "category": "vegetables",
+      "unit": "per crate"
+    },
+    {
+      "id": "onions",
+      "name": "Onions",
+      "category": "vegetables",
+      "unit": "per 10kg"
+    },
+    {
+      "id": "potatoes",
+      "name": "Potatoes",
+      "category": "vegetables",
+      "unit": "per 10kg"
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "category": "vegetables",
+      "unit": "per head"
+    },
+    {
+      "id": "rape",
+      "name": "Rape (Vegetable)",
+      "category": "vegetables",
+      "unit": "per bundle"
+    },
+    {
+      "id": "beans",
+      "name": "Sugar Beans",
+      "category": "legumes",
+      "unit": "per kg"
+    },
+    {
+      "id": "groundnuts",
+      "name": "Groundnuts",
+      "category": "legumes",
+      "unit": "per kg"
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken (Live)",
+      "category": "livestock",
+      "unit": "per bird"
+    }
+  ],
+  "last_updated": "2025-10-22",
+  "data_sources": [
+    "Mbare Musika Traders Association",
+    "ZimStat Market Surveys",
+    "Ministry of Agriculture Market Information",
+    "Provincial Agricultural Extension Officers"
+  ],
+  "note": "Prices are indicative and may vary. USD prices are at official exchange rate. ZWL prices subject to change."
+}
