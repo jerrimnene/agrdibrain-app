@@ -76,3 +76,6 @@ chroma_db/
 
 # OS
 Thumbs.db
+
+vector_store/chroma.sqlite3
+scripts/vector_store/chroma.sqlite3
